@@ -1,0 +1,36 @@
+# Config-Dateien mit sensiblen Daten
+config.ini
+
+# Log-Dateien
+*.log
+
+# CSV-Output-Dateien
+*.csv
+
+# PyInstaller Build-Dateien
+build/
+dist/
+*.spec
+
+# .exe-Dateien
+*.exe
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
